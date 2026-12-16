@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "subject": "Where is my order?",
+    "body": "My order has not arrived yet. Please check its status.",
+    "customer_email": "alex@example.com",
+    "order_id": "A123"
+  },
+  {
+    "id": 2,
+    "subject": "Refund request",
+    "body": "My order was cancelled. I want a refund.",
+    "customer_email": "sam@example.com",
+    "order_id": "A126"
+  },
+  {
+    "id": 3,
+    "subject": "Payment deducted twice",
+    "body": "I was charged twice for the same order.",
+    "customer_email": "mia@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": 4,
+    "subject": "App is crashing",
+    "body": "The application crashes whenever I open my orders.",
+    "customer_email": "john@example.com",
+    "order_id": ""
+  },
+  {
+    "id": 5,
+    "subject": "Delivery delay",
+    "body": "My package is delayed. Please tell me when it will arrive.",
+    "customer_email": "lisa@example.com",
+    "order_id": "A125"
+  },
+  {
+    "id": 6,
+    "subject": "Refund status",
+    "body": "I cancelled my order and want to know if I am eligible for a refund.",
+    "customer_email": "tom@example.com",
+    "order_id": "A126"
+  },
+  {
+    "id": 7,
+    "subject": "Website login issue",
+    "body": "I cannot log in to my account. The website shows an error.",
+    "customer_email": "emma@example.com",
+    "order_id": ""
+  },
+  {
+    "id": 8,
+    "subject": "Wrong item received",
+    "body": "I received the wrong product in my package.",
+    "customer_email": "noah@example.com",
+    "order_id": "A127"
+  },
+  {
+    "id": 9,
+    "subject": "Invoice request",
+    "body": "Please send me the invoice for my purchase.",
+    "customer_email": "olivia@example.com",
+    "order_id": "A124"
+  },
+  {
+    "id": 10,
+    "subject": "Order not received and refund",
+    "body": "My order is missing. I want to know its status and whether I can get a refund.",
+    "customer_email": "ryan@example.com",
+    "order_id": "A123"
+  }
+]
